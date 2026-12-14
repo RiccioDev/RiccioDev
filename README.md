@@ -38,6 +38,7 @@ Venho de cinco anos na gestão comercial e de equipas. Isso deu-me método para 
 **Automação e dados**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
 ![REST API](https://img.shields.io/badge/REST_API-334155?style=flat-square&logo=json&logoColor=white)
 ![Odoo](https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white)
@@ -48,11 +49,18 @@ Venho de cinco anos na gestão comercial e de equipas. Isso deu-me método para 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
 ---
 
 ## Projetos
+
+### [AgentDesk](https://github.com/RiccioDev/agentdesk)
+
+Agente de pós-venda replicável: nasceu de um pipeline que corre todos os dias numa operação real e passou a produto que qualquer empresa pode configurar. Cada cliente tem o seu ficheiro YAML — régua de contactos, voz e playbook da empresa — e o núcleo fica puro, sem fornecedores: os adaptadores entram por trás de interfaces (Odoo por JSON-RPC, WhatsApp Cloud API com webhook assinado, LLM compatível com OpenAI). Trava o envio fora do horário, não atropela quem falou com a loja há menos de 60 dias, não repete um marco (idempotência por chave `contacto·tipo·data`) e verifica cada mensagem com um linter de voz antes de sair. Tem modo de aprovação humana ou automático com travões, editor de configuração com lista fechada para o cliente e 112 testes com CI em três versões do Python.
+
+[Guia de leitura do código](https://github.com/RiccioDev/agentdesk/blob/main/docs/LER-O-CODIGO.md) · `Python` · `FastAPI` · `Odoo (JSON-RPC)` · `WhatsApp Cloud API` · `YAML`
 
 ### [Simmons Office](https://github.com/RiccioDev/simmons-office)
 
@@ -65,14 +73,6 @@ Escritório virtual 2D em que cada pessoa tem a sua mesa e a voz e o vídeo só 
 Aplicação web de uma biblioteca de bairro: catálogo gerado a partir de um array com `<template>`, pesquisa em direto, lista de leitura com delegação de eventos, tema escuro e inscrição com `FormData`. Sem `innerHTML` com dados e com o menu a respeitar `aria-expanded`.
 
 [Demo](https://biblioteca-do-bairro-37429.netlify.app) · `HTML` · `CSS` · `JavaScript`
-
-### Automação de pós-venda
-
-O projeto de que mais me orgulho. Um pipeline que corre todos os dias sozinho: lê as vendas no ERP (Odoo, por JSON-RPC), calcula as datas de acompanhamento de cada cliente, cria as tarefas no CRM e envia as mensagens pela WhatsApp Business API. As regras são a parte difícil — não duplicar contactos, não escrever a quem foi abordado há menos de 60 dias e parar quando o telefone não corresponde ao cliente. Base de 620 clientes, sincronizada com uma folha de Excel e com backup antes de cada alteração.
-
-`Python` · `Odoo` · `WhatsApp Business API` · `Excel`
-
-<sub>Código privado, por pertencer à empresa. Posso mostrar e explicar em entrevista.</sub>
 
 ---
 
