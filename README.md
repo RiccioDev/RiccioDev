@@ -17,7 +17,7 @@ Braga, Portugal
 
 Desenvolvedor front-end em início de carreira. Estudo Desenvolvimento Web Multimédia no IPCA, em Braga, e faço a formação de Engenheiro Front-End da EBAC.
 
-Trabalho sobretudo no front-end — HTML, CSS, JavaScript e TypeScript, com Angular — e uso Python no dia a dia para automatizar o que é repetitivo: integrações com APIs REST, tratamento de dados e agentes que executam tarefas por regras.
+Trabalho sobretudo no front-end (HTML, CSS, JavaScript e TypeScript, com Angular) e uso Python no dia a dia para automatizar o que é repetitivo: integrações com APIs REST, tratamento de dados e agentes que executam tarefas por regras.
 
 Venho de cinco anos na gestão comercial e de equipas. Isso deu-me método para resolver problemas, autonomia e a capacidade de traduzir o que o negócio precisa para o que o código tem de fazer.
 
@@ -58,7 +58,7 @@ Venho de cinco anos na gestão comercial e de equipas. Isso deu-me método para 
 
 ### [AgentDesk](https://github.com/RiccioDev/agentdesk)
 
-Agente de pós-venda replicável: nasceu de um pipeline que corre todos os dias numa operação real e passou a produto que qualquer empresa pode configurar. Cada cliente tem o seu ficheiro YAML — régua de contactos, voz e playbook da empresa — e o núcleo fica puro, sem fornecedores: os adaptadores entram por trás de interfaces (Odoo por JSON-RPC, WhatsApp Cloud API com webhook assinado, LLM compatível com OpenAI). Trava o envio fora do horário, não atropela quem falou com a loja há menos de 60 dias, não repete um marco (idempotência por chave `contacto·tipo·data`) e verifica cada mensagem com um linter de voz antes de sair. Tem modo de aprovação humana ou automático com travões, editor de configuração com lista fechada para o cliente e 112 testes com CI em três versões do Python.
+Agente de pós-venda replicável: nasceu de um pipeline que corre todos os dias numa operação real e passou a produto que qualquer empresa pode configurar. Cada cliente tem o seu ficheiro YAML (régua de contactos, voz e playbook da empresa) e o núcleo fica puro, sem fornecedores: os adaptadores entram por trás de interfaces (Odoo por JSON-RPC, WhatsApp Cloud API com webhook assinado, LLM compatível com OpenAI). Trava o envio fora do horário, não atropela quem falou com a loja há menos de 60 dias, não repete um marco (idempotência por chave `contacto·tipo·data`) e verifica cada mensagem com um linter de voz antes de sair. Tem modo de aprovação humana ou automático com travões, editor de configuração com lista fechada para o cliente e 112 testes com CI em três versões do Python.
 
 [Guia de leitura do código](https://github.com/RiccioDev/agentdesk/blob/main/docs/LER-O-CODIGO.md) · `Python` · `FastAPI` · `Odoo (JSON-RPC)` · `WhatsApp Cloud API` · `YAML`
 
@@ -80,15 +80,15 @@ Aplicação web de uma biblioteca de bairro: catálogo gerado a partir de um arr
 
 | Período | Função | Onde |
 | --- | --- | --- |
-| 2026 — atual | Responsável de pós-venda (remoto) | Simmons Dellion / TK Náutica |
-| 2025 — 2026 | Gerente de unidade de negócio | Simmons |
+| desde 2026 | Responsável de pós-venda (remoto) | Simmons Dellion / TK Náutica |
+| 2025 a 2026 | Gerente de unidade de negócio | Simmons |
 
 ---
 
 ## Formação
 
-- **CTESP em Desenvolvimento Web Multimédia** — IPCA, Instituto Politécnico do Cávado e do Ave · 2026–2028
-- **Engenheiro Front-End** — EBAC, Escola Britânica de Artes Criativas · em curso
+- **CTESP em Desenvolvimento Web Multimédia**, IPCA, Instituto Politécnico do Cávado e do Ave · 2026 a 2028
+- **Engenheiro Front-End**, EBAC, Escola Britânica de Artes Criativas · em curso
 
 ---
 
